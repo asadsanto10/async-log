@@ -1,0 +1,22 @@
+{
+  "name": "logger-benchmark",
+  "version": "1.0.0",
+  "description": "High-performance logging with Pino and Loki",
+  "main": "log.ts",
+  "type": "module",
+  "scripts": {
+    "benchmark": "tsx benchmark.ts",
+    "test": "tsx test-logger.ts",
+    "api-sim": "tsx api-simulation.ts",
+    "a": "tsx a.ts"
+  },
+  "dependencies": {
+    "pino": "^9.5.0",
+    "pino-loki": "^2.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
